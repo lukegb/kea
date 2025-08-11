@@ -1,4 +1,4 @@
-SUBDIRS = bootp flex_option high_availability lease_cmds perfmon
+SUBDIRS = bootp flex_option high_availability lease_cmds lease_query perfmon
 
 if HAVE_MYSQL
 SUBDIRS += mysql_cb
